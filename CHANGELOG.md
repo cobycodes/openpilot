@@ -1,3 +1,10 @@
+clempilot (2026-12-26)
+========================
+* A personal fork of sunnypilot 2026.003.000 for the 2027 Kia Seltos
+* New name, logo and loading screen
+* 2027 Kia Seltos: steering limits set from the Seltos, extra checks on steering commands
+* This project uses software from Haibin Wen and SUNNYPILOT LLC and is licensed under a custom license requiring permission for use.
+
 sunnypilot Version 2026.002.000 (2026-06-28)
 ========================
 * What's Changed (sunnypilot/sunnypilot)
