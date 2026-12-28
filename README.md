@@ -1,38 +1,42 @@
-![](https://user-images.githubusercontent.com/47793918/233812617-beab2e71-57b9-479e-8bff-c3931347ca40.png)
+<p align="center">
+  <img src="openpilot/selfdrive/assets/clempilot/logo.png" alt="Clementine, the clempilot logo" width="180">
+</p>
 
-## 🌞 What is sunnypilot?
-[sunnypilot](https://github.com/sunnyhaibin/sunnypilot) is a fork of comma.ai's openpilot, an open source driver assistance system. sunnypilot offers the user a unique driving experience for over 300+ supported car makes and models with modified behaviors of driving assist engagements. sunnypilot complies with comma.ai's safety rules as accurately as possible.
+<h1 align="center">clempilot</h1>
 
-## 💭 Join our Community Forum
-Join the official sunnypilot community forum to stay up to date with all the latest features and be a part of shaping the future of sunnypilot!
-* https://community.sunnypilot.ai/
+**clempilot is a personal fork of [sunnypilot](https://github.com/sunnypilot/sunnypilot).** It is a personal, non-commercial project to get a **2027 Kia Seltos** working, and to try out ideas along the way.
 
-## Documentation
-https://docs.sunnypilot.ai/ is your one stop shop for everything from features to installation to FAQ about the sunnypilot
+sunnypilot is itself a fork of comma.ai's [openpilot](https://github.com/commaai/openpilot). clempilot follows sunnypilot and picks up its updates over time.
 
-## 🚘 Running on a dedicated device in a car
-First, check out this list of items you'll need to [get started](https://community.sunnypilot.ai/t/getting-started-using-sunnypilot-in-your-supported-car/251).
+This is not a sunnypilot release. It is not made, endorsed or supported by sunnypilot or comma.ai, so please don't ask them for help with it. **If you want sunnypilot for your own car, use [the official project](https://github.com/sunnypilot/sunnypilot) instead.**
 
-## Installation
-Next, refer to the sunnypilot community forum for [installation instructions](https://community.sunnypilot.ai/t/read-before-installing-sunnypilot/254), as well as a complete list of [Recommended Branch Installations](https://community.sunnypilot.ai/t/recommended-branch-installations/235).
+Made by the owner of [IP Clem](https://ipclem.com).
 
-## 🎆 Pull Requests
-We welcome both pull requests and issues on GitHub. Bug fixes are encouraged.
+> **You must pay attention and be ready to take over at all times.** This is experimental software, tested by one person on one car. Use it at your own risk.
 
-Pull requests should be against the most current `master` branch.
+## What is different from sunnypilot
+
+* 2027 Kia Seltos support: steering, cruise buttons, turn signals and safety checks
+* clempilot name, logo and loading screen
+
+The car code is in [cobycodes/opendbc](https://github.com/cobycodes/opendbc). Everything else comes from sunnypilot and openpilot.
 
 ## 📊 User Data
 
-By default, sunnypilot uploads the driving data to comma servers. You can also access your data through [comma connect](https://connect.comma.ai/).
+By default, clempilot uploads the driving data to comma servers, the same as sunnypilot. You can also access your data through [comma connect](https://connect.comma.ai/).
 
-sunnypilot is open source software. The user is free to disable data collection if they wish to do so.
+clempilot is open source software. The user is free to disable data collection if they wish to do so.
 
-sunnypilot logs the road-facing camera, CAN, GPS, IMU, magnetometer, thermal sensors, crashes, and operating system logs.
+clempilot logs the road-facing camera, CAN, GPS, IMU, magnetometer, thermal sensors, crashes, and operating system logs.
 The driver-facing camera and microphone are only logged if you explicitly opt-in in settings.
 
 By using this software, you understand that use of this software or its related services will generate certain types of user data, which may be logged and stored at the sole discretion of comma. By accepting this agreement, you grant an irrevocable, perpetual, worldwide right to comma for the use of this data.
 
+If you turn on **sunnylink**, the device also connects to sunnypilot's servers. sunnylink is run by sunnypilot, not by this project.
+
 ## Licensing
+
+**This project uses software from Haibin Wen and SUNNYPILOT LLC and is licensed under a custom license requiring permission for use.** See [LICENSE.md](LICENSE.md).
 
 sunnypilot is released under the [MIT License](LICENSE). This repository includes original work as well as significant portions of code derived from [openpilot by comma.ai](https://github.com/commaai/openpilot), which is also released under the MIT license with additional disclaimers.
 
@@ -48,27 +52,6 @@ The original openpilot license notice, including comma.ai’s indemnification an
 
 For full license terms, please see the [`LICENSE`](LICENSE) file.
 
-## 💰 Support sunnypilot
-If you find any of the features useful, consider becoming a [sponsor on GitHub](https://github.com/sponsors/sunnyhaibin) to support future feature development and improvements.
+## Thanks
 
-
-By becoming a sponsor, you will gain access to exclusive content, early access to new features, and the opportunity to directly influence the project's development.
-
-
-<h3>GitHub Sponsor</h3>
-
-<a href="https://github.com/sponsors/sunnyhaibin">
-  <img src="https://user-images.githubusercontent.com/47793918/244135584-9800acbd-69fd-4b2b-bec9-e5fa2d85c817.png" alt="Become a Sponsor" width="300" style="max-width: 100%; height: auto;">
-</a>
-<br>
-
-<h3>PayPal</h3>
-
-<a href="https://paypal.me/sunnyhaibin0850" target="_blank">
-<img src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" alt="PayPal this" title="PayPal - The safer, easier way to pay online!" border="0" />
-</a>
-<br></br>
-
-Your continuous love and support are greatly appreciated! Enjoy 🥰
-
-<span>-</span> Jason, Founder of sunnypilot
+Nearly all of this is the work of the [sunnypilot](https://github.com/sunnypilot/sunnypilot) and [openpilot](https://github.com/commaai/openpilot) contributors. If you find it useful, please [support sunnypilot](https://github.com/sponsors/sunnyhaibin).

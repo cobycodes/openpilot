@@ -175,8 +175,8 @@ msgid "Change lanes with driver assistance."
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Changing this setting will restart sunnypilot if the car is powered on."
-msgstr "La modification de ce réglage redémarrera sunnypilot si la voiture est sous tension."
+msgid "Changing this setting will restart clempilot if the car is powered on."
+msgstr "La modification de ce réglage redémarrera clempilot si la voiture est sous tension."
 
 #: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
 msgid "Choose your sponsorship tier and confirm your support"
@@ -207,8 +207,8 @@ msgid "Decline"
 msgstr "Refuser"
 
 #: openpilot/selfdrive/ui/layouts/onboarding.py
-msgid "Decline, uninstall sunnypilot"
-msgstr "Refuser, désinstaller sunnypilot"
+msgid "Decline, uninstall clempilot"
+msgstr "Refuser, désinstaller clempilot"
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "Determine a path to drive."
@@ -315,12 +315,12 @@ msgid "Enable Tethering"
 msgstr "Activer le partage de connexion"
 
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Enable driver monitoring even when sunnypilot is not engaged."
-msgstr "Activer la surveillance du conducteur même lorsque sunnypilot n'est pas engagé."
+msgid "Enable driver monitoring even when clempilot is not engaged."
+msgstr "Activer la surveillance du conducteur même lorsque clempilot n'est pas engagé."
 
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Enable sunnypilot"
-msgstr "Activer sunnypilot"
+msgid "Enable clempilot"
+msgstr "Activer clempilot"
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "Engage openpilot"
@@ -735,8 +735,8 @@ msgid "Review Training Guide"
 msgstr "Consulter le guide d'entraînement"
 
 #: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Review the rules, features, and limitations of sunnypilot"
-msgstr "Consultez les règles, fonctionnalités et limitations de sunnypilot"
+msgid "Review the rules, features, and limitations of clempilot"
+msgstr "Consultez les règles, fonctionnalités et limitations de clempilot"
 
 #: openpilot/selfdrive/ui/layouts/settings/software.py
 msgid "SELECT"
@@ -943,16 +943,16 @@ msgid "Welcome to openpilot"
 msgstr "Bienvenue sur openpilot"
 
 #: openpilot/selfdrive/ui/layouts/onboarding.py
-msgid "Welcome to sunnypilot"
-msgstr "Bienvenue sur sunnypilot"
+msgid "Welcome to clempilot"
+msgstr "Bienvenue sur clempilot"
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "What is openpilot?"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "When enabled, pressing the accelerator pedal will disengage sunnypilot."
-msgstr "Lorsqu'activé, appuyer sur la pédale d'accélérateur désengagera sunnypilot."
+msgid "When enabled, pressing the accelerator pedal will disengage clempilot."
+msgstr "Lorsqu'activé, appuyer sur la pédale d'accélérateur désengagera clempilot."
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "When it's safe, gently nudge the steering wheel towards your desired lane."
@@ -991,12 +991,12 @@ msgid "Yes"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/onboarding.py
-msgid "You must accept the Terms of Service in order to use sunnypilot."
-msgstr "Vous devez accepter les conditions d'utilisation pour utiliser sunnypilot."
+msgid "You must accept the Terms of Service in order to use clempilot."
+msgstr "Vous devez accepter les conditions d'utilisation pour utiliser clempilot."
 
 #: openpilot/selfdrive/ui/layouts/onboarding.py
-msgid "You must accept the Terms of Service to use sunnypilot. Read the latest terms at https://sunnypilot.ai/terms before continuing."
-msgstr "Vous devez accepter les conditions d'utilisation pour utiliser sunnypilot. Consultez les dernières conditions sur https://sunnypilot.ai/terms avant de continuer."
+msgid "You must accept the Terms of Service to use clempilot. Read the latest terms at https://sunnypilot.ai/terms before continuing."
+msgstr "Vous devez accepter les conditions d'utilisation pour utiliser clempilot. Consultez les dernières conditions sur https://sunnypilot.ai/terms avant de continuer."
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "You must pay attention at all times."
@@ -1110,15 +1110,15 @@ msgid "right"
 msgstr "droite"
 
 #: openpilot/selfdrive/ui/layouts/settings/developer.py
-msgid "sunnypilot Longitudinal Control (Alpha)"
-msgstr "Contrôle longitudinal sunnypilot (Alpha)"
+msgid "clempilot Longitudinal Control (Alpha)"
+msgstr "Contrôle longitudinal clempilot (Alpha)"
 
 #: openpilot/selfdrive/ui/onroad/alert_renderer.py
-msgid "sunnypilot Unavailable"
-msgstr "sunnypilot indisponible"
+msgid "clempilot Unavailable"
+msgstr "clempilot indisponible"
 
 #: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "sunnypilot requires the device to be mounted within 4° left or right and within 5° up or 9° down."
+msgid "clempilot requires the device to be mounted within 4° left or right and within 5° up or 9° down."
 msgstr ""
 
 #: openpilot/system/ui/widgets/network.py

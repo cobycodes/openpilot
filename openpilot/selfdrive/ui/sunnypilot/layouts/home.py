@@ -13,9 +13,15 @@ from openpilot.system.ui.widgets.label import gui_label
 
 BRAND_FONT_SIZE = 48
 BRAND_DESC_SPACING = 12
+BRAND_LOGO_SIZE = 64
+BRAND_LOGO_SPACING = 16
 
 
 class HomeLayoutSP(HomeLayout):
+  def __init__(self):
+    super().__init__()
+    self._brand_logo = gui_app.texture("clempilot/logo.png", BRAND_LOGO_SIZE, BRAND_LOGO_SIZE)
+
   def _render_header(self):
     font = gui_app.font(FontWeight.MEDIUM)
 
@@ -51,7 +57,7 @@ class HomeLayoutSP(HomeLayout):
     version_right = self.header_rect.x + self.header_rect.width
     version_left = version_right - version_text_width
 
-    brand = "sunnypilot"
+    brand = "clempilot"
     description = self.params.get("UpdaterCurrentDescription") or ""
 
     desc_width = 0
@@ -61,8 +67,13 @@ class HomeLayoutSP(HomeLayout):
       desc_rect = rl.Rectangle(version_right - desc_width, self.header_rect.y, desc_width, self.header_rect.height)
       gui_label(desc_rect, description, BRAND_FONT_SIZE, rl.WHITE, alignment=TextAlignment.RIGHT)
 
-    brand_size = measure_text_cached(gui_app.font(FontWeight.AUDIOWIDE), brand, BRAND_FONT_SIZE)
+    brand_size = measure_text_cached(gui_app.font(FontWeight.BOLD), brand, BRAND_FONT_SIZE)
     spacing = BRAND_DESC_SPACING if description else 0
     brand_x = version_right - desc_width - spacing - brand_size.x
     brand_rect = rl.Rectangle(max(version_left, brand_x), self.header_rect.y, brand_size.x, self.header_rect.height)
-    gui_label(brand_rect, brand, BRAND_FONT_SIZE, rl.WHITE, font_weight=FontWeight.AUDIOWIDE)
+    gui_label(brand_rect, brand, BRAND_FONT_SIZE, rl.WHITE, font_weight=FontWeight.BOLD)
+
+    logo_x = brand_rect.x - BRAND_LOGO_SPACING - BRAND_LOGO_SIZE
+    if logo_x >= version_left:
+      logo_y = self.header_rect.y + (self.header_rect.height - BRAND_LOGO_SIZE) / 2
+      rl.draw_texture_v(self._brand_logo, rl.Vector2(int(logo_x), int(logo_y)), rl.WHITE)
