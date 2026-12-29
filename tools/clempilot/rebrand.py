@@ -3,7 +3,8 @@
 Reapply the clempilot name and logo on top of a fresh sunnypilot version. Safe to run more than once.
 
 After pulling in a new sunnypilot version:
-  1. bring back our own files:  git checkout <previous clempilot commit> -- README.md openpilot/selfdrive/assets/clempilot
+  1. bring back our own files:  git checkout <previous clempilot commit> -- README.md openpilot/selfdrive/assets/clempilot \
+       openpilot/sunnypilot/common/version.h .github/ISSUE_TEMPLATE
   2. run this script, and fix whatever it lists under "NEEDS A LOOK" by hand
   3. rebuild the remote settings pages:  python openpilot/sunnypilot/sunnylink/tools/compile_settings_ui.py
 
@@ -159,6 +160,9 @@ def main() -> int:
   for path in ("LICENSE", "LICENSE.md"):
     if not os.path.exists(path):
       problems.append(f"{path} is missing, it has to stay")
+  version = "openpilot/sunnypilot/common/version.h"
+  if re.search(r'SUNNYPILOT_VERSION "20\d\d\.', read(version)):
+    problems.append(f"{version} has sunnypilot's version, see step 1 at the top of this script")
   if "SUNNYPILOT LLC" not in read("README.md"):
     problems.append("README.md: the license acknowledgment is missing")
 

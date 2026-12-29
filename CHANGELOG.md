@@ -1,5 +1,6 @@
-clempilot (2026-12-28)
+clempilot 1.0.0 (2026-12-28)
 ========================
+* First numbered clempilot version, based on sunnypilot 2026.003.000
 * Updated to sunnypilot's newest Hyundai/Kia angle steering version (2026-12-26)
 * 2027 Kia Seltos: uses sunnypilot's steering limits, 175 degrees at most (was 360) and 2.2 degrees per step (was 5)
 * This project uses software from Haibin Wen and SUNNYPILOT LLC and is licensed under a custom license requiring permission for use.

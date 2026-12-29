@@ -1,47 +1,43 @@
 name: Bug report
-description: For issues with running openpilot on your comma device
+description: Something in clempilot doesn't work as expected
 labels: ["bug"]
 body:
 
   - type: markdown
     attributes:
-      value: >
-        Before creating a **bug report**, please check the following:
-          * If the issue likely only affects your car model or make, go back and open a **car bug report** instead.
-          * If the issue is related to the driving or driver monitoring models, you should open a [discussion](https://github.com/commaai/openpilot/discussions/categories/model-feedback) instead.
-          * Ensure you're running the latest openpilot release.
-          * Ensure you're using officially supported hardware. Issues running on PCs have a different issue template.
-          * Ensure there isn't an existing issue for your bug. If there is, leave a comment on the existing issue.
-          * Ensure you're running stock openpilot. We cannot look into bug reports from forks.
+      value: |
+        clempilot is a personal fork of sunnypilot for the 2027 Kia Seltos, so support is limited.
 
-        If you're unsure whether you've hit a bug, check out the #installation-help channel in the [community Discord server](https://discord.comma.ai).
+        * Issues are public. Don't post your location, dongle ID, drive links or other personal details.
+        * If it also happens on [sunnypilot](https://github.com/sunnypilot/sunnypilot) itself, please report it there instead.
+        * Please don't contact sunnypilot or comma.ai for help with this fork.
 
   - type: textarea
+    id: description
     attributes:
-      label: Describe the bug
-      description: Also include a description of how to reproduce the bug
-    validations:
-      required: true
-
-  - type: input
-    id: route
-    attributes:
-      label: Provide a route where the issue occurs
-      description: Ensure the route is fully uploaded at https://useradmin.comma.ai. We cannot look into issues without routes, or at least a Dongle ID.
-      placeholder: 77611a1fac303767|2020-05-11--16-37-07
+      label: What happened?
+      description: What you did, what you expected, and what happened instead
     validations:
       required: true
 
   - type: input
     id: version
     attributes:
-      label: openpilot version
-      description: If you're not on release, provide the commit hash
-      placeholder: 0.8.10
+      label: clempilot version
+      description: Shown on the software page in the settings, with the commit
+      placeholder: 1.0.0 (9d023ea)
+    validations:
+      required: true
+
+  - type: input
+    id: car
+    attributes:
+      label: Car and device
+      placeholder: 2027 Kia Seltos, comma 4
     validations:
       required: true
 
   - type: textarea
+    id: more
     attributes:
-      label: Additional info
-
+      label: Anything else?
