@@ -4,24 +4,42 @@
 
 <h1 align="center">clempilot</h1>
 
-**clempilot is a personal fork of [sunnypilot](https://github.com/sunnypilot/sunnypilot).** It is a personal, non-commercial project to get a **2027 Kia Seltos** working, and to try out ideas along the way.
+<p align="center">
+  <b>A personal, downstream fork of <a href="https://github.com/sunnypilot/sunnypilot">sunnypilot</a> for the 2027 Kia Seltos</b>
+</p>
 
-sunnypilot is itself a fork of comma.ai's [openpilot](https://github.com/commaai/openpilot). clempilot follows sunnypilot and picks up its updates over time.
+## Overview
 
-This is not a sunnypilot release. It is not made, endorsed or supported by sunnypilot or comma.ai, so please don't ask them for help with it. **If you want sunnypilot for your own car, use [the official project](https://github.com/sunnypilot/sunnypilot) instead.**
+clempilot is a personal, non-commercial project that adds 2027 Kia Seltos support to [sunnypilot](https://github.com/sunnypilot/sunnypilot), a driver assistance system based on comma.ai's [openpilot](https://github.com/commaai/openpilot). It is maintained by one person, the owner of [IP Clem](https://ipclem.com), and tested on one car.
 
-Made by the owner of [IP Clem](https://ipclem.com).
+It is a **fork**, not a separate product. clempilot stays downstream of sunnypilot: updates are merged in from sunnypilot periodically, and only a small set of changes is kept on top.
 
-> **You must pay attention and be ready to take over at all times.** This is experimental software, tested by one person on one car. Use it at your own risk.
+> [!NOTE]
+> clempilot is not an official sunnypilot release, and it is not affiliated with, endorsed by or supported by sunnypilot or comma.ai. Please don't contact them for help with this fork. To use sunnypilot in your own car, install [the official project](https://github.com/sunnypilot/sunnypilot).
 
-## What is different from sunnypilot
+> [!WARNING]
+> This is experimental driver assistance software. It does not make a car self-driving. The driver must pay attention and be ready to take over at all times. Use it at your own risk.
 
-* 2027 Kia Seltos support: steering, cruise buttons, turn signals and safety checks
-* clempilot name, logo and loading screen
+## Changes from sunnypilot
 
-The car code is in [cobycodes/opendbc](https://github.com/cobycodes/opendbc). Everything else comes from sunnypilot and openpilot.
+| Area | Change |
+|---|---|
+| Vehicle support | 2027 Kia Seltos: steering, cruise buttons, turn signals and safety checks |
+| Branding | clempilot name, logo and loading screen |
+| Updater | Skips old component versions that are no longer available upstream |
 
-## 📊 User Data
+Everything else comes from sunnypilot and openpilot. Release notes are in [CHANGELOG.md](CHANGELOG.md).
+
+## Related repositories
+
+| Repository | Role |
+|---|---|
+| [cobycodes/openpilot](https://github.com/cobycodes/openpilot) | This repository: the main clempilot software |
+| [cobycodes/opendbc](https://github.com/cobycodes/opendbc) | Car support and safety code, including the 2027 Kia Seltos |
+| [sunnypilot/sunnypilot](https://github.com/sunnypilot/sunnypilot) | Direct upstream of this fork |
+| [commaai/openpilot](https://github.com/commaai/openpilot) | Original project that sunnypilot is based on |
+
+## User data
 
 By default, clempilot uploads the driving data to comma servers, the same as sunnypilot. You can also access your data through [comma connect](https://connect.comma.ai/).
 
@@ -52,6 +70,6 @@ The original openpilot license notice, including comma.ai’s indemnification an
 
 For full license terms, please see the [`LICENSE`](LICENSE) file.
 
-## Thanks
+## Acknowledgments
 
-Nearly all of this is the work of the [sunnypilot](https://github.com/sunnypilot/sunnypilot) and [openpilot](https://github.com/commaai/openpilot) contributors. If you find it useful, please [support sunnypilot](https://github.com/sponsors/sunnyhaibin).
+clempilot exists because of the work of the [sunnypilot](https://github.com/sunnypilot/sunnypilot) and [openpilot](https://github.com/commaai/openpilot) contributors, who wrote nearly all of this code. If you find it useful, please consider [supporting sunnypilot](https://github.com/sponsors/sunnyhaibin).
