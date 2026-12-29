@@ -10,7 +10,7 @@
 
 ## Overview
 
-clempilot is a personal, non-commercial project that adds 2027 Kia Seltos support to [sunnypilot](https://github.com/sunnypilot/sunnypilot), a driver assistance system based on comma.ai's [openpilot](https://github.com/commaai/openpilot). It is developed by [IP Clem](https://ipclem.com) and tested on a single vehicle.
+clempilot is a personal, non-commercial project that adds 2027 Kia Seltos support to [sunnypilot](https://github.com/sunnypilot/sunnypilot), a driver assistance system based on comma.ai's [openpilot](https://github.com/commaai/openpilot). It is tested on a single vehicle.
 
 It is a **fork**, not a separate product. clempilot stays downstream of sunnypilot: updates are merged in from sunnypilot periodically, and only a small set of changes is kept on top.
 
@@ -38,19 +38,6 @@ Everything else comes from sunnypilot and openpilot. Release notes are in [CHANG
 | [cobycodes/opendbc](https://github.com/cobycodes/opendbc) | Car support and safety code, including the 2027 Kia Seltos |
 | [sunnypilot/sunnypilot](https://github.com/sunnypilot/sunnypilot) | Direct upstream of this fork |
 | [commaai/openpilot](https://github.com/commaai/openpilot) | Original project that sunnypilot is based on |
-
-## User data
-
-By default, clempilot uploads the driving data to comma servers, the same as sunnypilot. You can also access your data through [comma connect](https://connect.comma.ai/).
-
-clempilot is open source software. The user is free to disable data collection if they wish to do so.
-
-clempilot logs the road-facing camera, CAN, GPS, IMU, magnetometer, thermal sensors, crashes, and operating system logs.
-The driver-facing camera and microphone are only logged if you explicitly opt-in in settings.
-
-By using this software, you understand that use of this software or its related services will generate certain types of user data, which may be logged and stored at the sole discretion of comma. By accepting this agreement, you grant an irrevocable, perpetual, worldwide right to comma for the use of this data.
-
-If you turn on **sunnylink**, the device also connects to sunnypilot's servers. sunnylink is run by sunnypilot, not by this project.
 
 ## Licensing
 
