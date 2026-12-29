@@ -10,7 +10,7 @@
 
 ## Overview
 
-clempilot is a personal, non-commercial project that adds 2027 Kia Seltos support to [sunnypilot](https://github.com/sunnypilot/sunnypilot), a driver assistance system based on comma.ai's [openpilot](https://github.com/commaai/openpilot). It is maintained by one person, the owner of [IP Clem](https://ipclem.com), and tested on one car.
+clempilot is a personal, non-commercial project that adds 2027 Kia Seltos support to [sunnypilot](https://github.com/sunnypilot/sunnypilot), a driver assistance system based on comma.ai's [openpilot](https://github.com/commaai/openpilot). It is developed by [IP Clem](https://ipclem.com) and tested on a single vehicle.
 
 It is a **fork**, not a separate product. clempilot stays downstream of sunnypilot: updates are merged in from sunnypilot periodically, and only a small set of changes is kept on top.
 
